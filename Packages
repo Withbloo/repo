@@ -83,3 +83,20 @@ Tag: role::hacker
 Author: Local
 Name: VarCleaner
 
+Package: com.local.varcleaner
+Version: 2.2.0-1+debug
+Architecture: iphoneos-arm64e
+Maintainer: Local
+Installed-Size: 372
+Depends: preferenceloader, mobilesubstrate
+Filename: debs/com.local.varcleaner_2.2.0-1+debug_iphoneos-arm64e.deb
+Size: 57040
+MD5sum: 98c7e02500ab0c2f0f09956b3d4e3797
+SHA1: 112a00ee8fce560c888c38a328ff1501fc25f433
+SHA256: 8a6cd2bf2513794de0414a7e8dd2ec82e33fb7d8f93b468b6f4e642cdc5e1d6a
+Section: System
+Description: 这是一个代码完全由Gemini编写的插件，功能是定时扫描并清理插件及巨魔app生成的var文件，从而避免被某些应用检测到暴露越狱环境。
+Tag: role::hacker
+Author: Local
+Name: VarCleaner
+
