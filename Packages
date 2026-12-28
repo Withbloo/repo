@@ -15,3 +15,20 @@ Tag: role::hacker
 Author: Local
 Name: VarCleaner
 
+Package: com.local.varcleaner
+Version: 2.0.0-1+debug
+Architecture: iphoneos-arm64e
+Maintainer: Local
+Installed-Size: 352
+Depends: preferenceloader, mobilesubstrate
+Filename: debs/com.local.varcleaner_2.0.0-1+debug_iphoneos-arm64e.deb
+Size: 53930
+MD5sum: 3aa2eabf811d48fa375fd73d5207a3fa
+SHA1: 033db4fdfd6ecbb2ed91b6ab9fa64397ec59a64d
+SHA256: 9d858b52a919a4028e38859004e58dd3ee7b53a9de0204cb711a6b984d6c1b8f
+Section: System
+Description: Native RootHide varClean daemon with SpringBoard banner notifications, regex rules and Settings panel.
+Tag: role::hacker
+Author: Local
+Name: VarCleaner
+
