@@ -22,7 +22,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "2.2.2"
+          "text": "2.3.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -50,6 +50,33 @@
           "class": "DepictionTableTextView",
           "title": "Seller",
           "text": "withbloo"
+        }
+      ]
+    },
+    {
+      "tabname": "更新日志",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "2.3.0"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **安全删除升级**：改用 `openat` / `fstatat(AT_SYMLINK_NOFOLLOW)` / `unlinkat` 目录描述符遍历删除，不跟随符号链接、拒绝特殊文件、防止跨挂载点并限制递归深度，同时记录实际释放字节数。\n- **防并发运行锁**：新增 `flock()` 锁文件机制，避免两次扫描重叠执行。\n- **预览确认流程**：设置页手动按钮改为「预览并确认清理」，先演练展示最多 15 项候选路径，确认后再执行清理。\n- **前台应用保护**：新增「保护当前前台应用」开关（默认开启），识别到前台应用时自动跳过其关联项目；锁屏/桌面或接口不可用时不会中止后台定时扫描。\n- **历史记录**：记录最近 10 次运行摘要，状态弹窗中展示最近 5 条。\n- **兼容修复**：保持对系统真实 `/var/...` 规则目录的扫描，并保留 Sileo 详情页 `DepictionTabView` 结构。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "2.2.2"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 新增 Sileo 专属图标与 Native Depiction `Information` 详情页。\n- 移除描述中的 iOS 版本文字，改为在 `Information` 栏展示。",
+          "useSpacing": true
         }
       ]
     }
