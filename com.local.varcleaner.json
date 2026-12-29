@@ -22,7 +22,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "2.3.2"
+          "text": "2.3.3"
         },
         {
           "class": "DepictionTableTextView",
@@ -57,6 +57,18 @@
       "tabname": "更新日志",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "2.3.3"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **优化定时调度精度**：`LaunchDaemon` 轻量检查间隔 `StartInterval` 由 30 分钟缩短为 10 分钟（不到定时仅查时间戳、不扫盘），降低 iOS 休眠延迟与重载后的定时误差。\n- **分离预览与定时基准**：新增 `lastAutoRunTimestamp`；手动预览不再推迟下一次自动定时清理，只有自动运行或确认执行的手动清理才会重置定时基准。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionHeaderView",
           "title": "2.3.2"
