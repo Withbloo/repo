@@ -1,0 +1,56 @@
+{
+  "minVersion": "0.1",
+  "tintColor": "#14B8A6",
+  "tabs": [
+    {
+      "tabname": "详情",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "这是一个代码完全由 Gemini 编写的插件，功能是定时扫描并清理插件及巨魔 App 生成的 `/var` 文件（清理规则与原版 RootHide 规则一致），从而避免被某些应用检测到暴露越狱环境。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Information"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "2.2.2"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "iOS Versions",
+          "text": "15.0 - 17.x"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Architecture",
+          "text": "RootHide (arm64e)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Updated",
+          "text": "December 29, 2026"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Developer"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Seller",
+          "text": "withbloo"
+        }
+      ]
+    }
+  ]
+}
