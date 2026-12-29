@@ -1,5 +1,6 @@
 {
-  "minVersion": "0.1",
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
   "tintColor": "#14B8A6",
   "tabs": [
     {
