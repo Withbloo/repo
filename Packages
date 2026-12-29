@@ -174,3 +174,22 @@ Icon: https://withbloo.github.io/repo/varcleaner-icon.png
 Name: VarCleaner
 Sileodepiction: https://withbloo.github.io/repo/com.local.varcleaner.json
 
+Package: com.local.varcleaner
+Version: 2.3.2
+Architecture: iphoneos-arm64e
+Maintainer: withbloo
+Installed-Size: 360
+Depends: preferenceloader, mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.local.varcleaner_2.3.2_iphoneos-arm64e.deb
+Size: 53094
+MD5sum: a13f67cbc24cf440154ef1376d385857
+SHA1: 020c11794de91af61127015e378a864d05f231f1
+SHA256: d2c5de49588ad400ae94d03526da00733d0129e75a9eb91c3ff3b00158d1bdc7
+Section: System
+Description: 这是一个Ai全程参与编写的插件，功能是定时扫描并清理插件及巨魔app生成的var文件（清理规则与原版roothide规则一致），从而避免被某些应用检测到暴露越狱环境。
+Tag: role::hacker
+Author: withbloo
+Icon: https://withbloo.github.io/repo/varcleaner-icon.png
+Name: VarCleaner
+Sileodepiction: https://withbloo.github.io/repo/com.local.varcleaner.json
+
