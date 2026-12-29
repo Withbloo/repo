@@ -22,7 +22,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "2.3.0"
+          "text": "2.3.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -57,6 +57,18 @@
       "tabname": "更新日志",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "2.3.1"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **精简运行日志**：每次扫描仅记录 1 行汇总（运行方式、文件数与释放大小），移除 `开始扫描`、逐文件 `[DRY-RUN]` / `[CLEANED]` 和 `NOTICE posted` 等冗余日志，状态弹窗更清爽。\n- **保留异常排查**：仅在规则读取失败、安全拦截、前台保护跳过或删除出错时额外记录日志。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionHeaderView",
           "title": "2.3.0"
