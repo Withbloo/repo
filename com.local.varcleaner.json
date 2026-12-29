@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "这是一个代码完全由 Gemini 编写的插件，功能是定时扫描并清理插件及巨魔 App 生成的 `/var` 文件（清理规则与原版 RootHide 规则一致），从而避免被某些应用检测到暴露越狱环境。",
+          "markdown": "这是一个Ai全程参与编写的插件，功能是定时扫描并清理插件及巨魔 App 生成的 `/var` 文件（清理规则与原版 RootHide 规则一致），从而避免被某些应用检测到暴露越狱环境。",
           "useSpacing": true
         },
         {
@@ -22,7 +22,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "2.3.1"
+          "text": "2.3.2"
         },
         {
           "class": "DepictionTableTextView",
@@ -57,6 +57,18 @@
       "tabname": "更新日志",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "2.3.2"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **修复历史记录权限**：`history.plist` 权限由 `0600` 改为 `0644`，解决设置页无法读取「最近运行记录」的问题。\n- **新增触发 ID 与加长轮询**：手动预览/清理携带唯一 `triggerID` 回写状态文件，避免误读自动任务结果；预览超时延至 20 秒、清理超时延至 30 秒。\n- **性能优化**：缓存已编译的正则规则；减少遍历时的前台应用查询频率；日志按时间回滚改为每次进程启动仅执行一次。\n- **文案与代码清理**：移除永远走不到的「扫描已中止」死代码；修正规则弹窗说明文字。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionHeaderView",
           "title": "2.3.1"
